@@ -1,0 +1,7 @@
+{
+  "markets": 32,
+  "configurations": 96,
+  "concentration_catalog_values": 80640,
+  "catalogs_per_configuration": 120,
+  "protocol_files_verified": true
+}

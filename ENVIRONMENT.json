@@ -1,0 +1,6 @@
+{
+  "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "dependencies": "Python standard library only",
+  "preflight": "144 rational Fraction known-answer cases passed before scientific collection; excluded from study cohort",
+  "source_model": "Independent implementation of published PL/MNL equations; not original author code"
+}

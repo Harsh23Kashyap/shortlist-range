@@ -1,0 +1,70 @@
+{
+  "complete": true,
+  "independent_catalog_values": 80640,
+  "max_absolute_revenue_difference": 1.4210854715202004e-14,
+  "rational_known_answer_checks": 144,
+  "market_count": 32,
+  "configuration_count": 96,
+  "primary_comparator": "nominal",
+  "mean_worst_regret": {
+    "deterministic": 0.01230787991032304,
+    "nominal": 0.005402809756465719,
+    "mean_grid": 0.005197670406565917,
+    "range": 0.005197670406565917,
+    "all_display": 0.007985314815500846,
+    "direct": 0.10951240909306599
+  },
+  "paired_reductions": {
+    "nominal": {
+      "mean": 0.0002051393498998025,
+      "bootstrap_95": [
+        0.0,
+        0.0006154180496994075
+      ],
+      "market_wins": 1,
+      "market_losses": 0,
+      "market_ties": 31
+    },
+    "mean_grid": {
+      "mean": 0.0,
+      "bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "market_wins": 0,
+      "market_losses": 0,
+      "market_ties": 32
+    },
+    "deterministic": {
+      "mean": 0.007110209503757124,
+      "bootstrap_95": [
+        0.0016691377078662355,
+        0.01385601998584207
+      ],
+      "market_wins": 6,
+      "market_losses": 0,
+      "market_ties": 26
+    },
+    "all_display": {
+      "mean": 0.00278764440893493,
+      "bootstrap_95": [
+        0.0001871151527828806,
+        0.00684098615586072
+      ],
+      "market_wins": 4,
+      "market_losses": 0,
+      "market_ties": 28
+    },
+    "direct": {
+      "mean": 0.10431473868650007,
+      "bootstrap_95": [
+        0.06921596426810836,
+        0.14358845196133402
+      ],
+      "market_wins": 24,
+      "market_losses": 0,
+      "market_ties": 8
+    }
+  },
+  "limits": "Authored finite markets; fixed grids and one ranking-score family, no real customers or assistant ranking queries; intervals cover authored market resampling only. Training-grid optimality is an objective guarantee, not an empirical improvement."
+}
