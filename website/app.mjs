@@ -50,7 +50,13 @@ function render(){
   const curve=el('curve');clearFigure(curve);
   const maximum=Math.max(...c.oracle)*1.1,x=a=>55+490*(a-.25)/2.75,y=v=>210-175*v/maximum;
   for(const value of [0,maximum/2,maximum])curve.append(svg('line',{x1:55,x2:545,y1:y(value),y2:y(value),class:'axis'}),svg('text',{x:45,y:y(value)+5,'text-anchor':'end'},value.toFixed(1)));
-  for(const a of concentrations)curve.append(svg('text',{x:x(a),y:242,'text-anchor':'middle'},String(a)));
+  for(const a of [.25,1,2,3])curve.append(svg('text',{x:x(a),y:242,'text-anchor':'middle'},String(a)));
+  el('curve-rows').replaceChildren();
+  for(const a of concentrations){
+    const row=document.createElement('tr');
+    [String(a),evaluate(m,offered,capacity,a).revenue.toFixed(4),c.oracle[c.alphas.indexOf(a)].toFixed(4)].forEach((value,i)=>{const cell=document.createElement(i===0?'th':'td');if(i===0)cell.scope='row';cell.textContent=value;row.append(cell);});
+    el('curve-rows').append(row);
+  }
   const chosen=concentrations.map(a=>[x(a),y(evaluate(m,offered,capacity,a).revenue)]),best=concentrations.map(a=>[x(a),y(c.oracle[c.alphas.indexOf(a)])]);
   const path=points=>points.map(([a,b],i)=>(i?'L':'M')+a+' '+b).join(' ');
   curve.append(svg('path',{d:path(best),class:'oracle-line'}),svg('path',{d:path(chosen),class:'curve-line'}));
