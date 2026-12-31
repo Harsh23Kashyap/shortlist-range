@@ -1,5 +1,7 @@
 # Shortlist Range
 
+[Study website](https://harsh23kashyap.github.io/shortlist-range/)
+
 A small catalog decision workbench alongside [AI-Mediation in Retail Markets: Revenue Effects and Assortment Optimization](https://arxiv.org/abs/2610.12917v1), by Omar El Housni and Marouane Ibn Brahim.
 
 ## What the study found
