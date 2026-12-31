@@ -721,3 +721,12 @@ nav {
     font-size: 0.8rem;
   }
 }
+
+@media (max-width: 420px) {
+  .hero { grid-template-columns: minmax(0, 1fr); }
+  .hero > * { min-inline-size: 0; }
+  .hero h1 { overflow-wrap: anywhere; }
+  .workspace { grid-template-columns: minmax(0, 1fr); }
+  .product { flex-wrap: wrap; gap: .4rem .75rem; }
+  .product label, .product span { min-inline-size: 0; overflow-wrap: anywhere; }
+}
